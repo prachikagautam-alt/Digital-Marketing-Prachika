@@ -1,10 +1,12 @@
+<p align="center"><img src="assets/sparsh-logo.svg" alt="Sparsh — Daily care, softly" width="560"></p>
+
 # SPARSH — Digital Marketing Campaign Development
 
-PGDM 2026–28 | Adobe Digital Marketing Skill Development practical project
+**PGDM 2026–28 | Adobe Digital Marketing Skill Development practical project**
 
 Sparsh is a hypothetical Indian skincare brand. Campaign idea: **Daily care, softly.**
 
-> Academic simulation only: brand, products, prices, sample campaign data and results are fictional. No paid campaign has been launched, no ad account has been connected and no actual sales or performance are claimed.
+> **Academic simulation:** Brand, products, prices, sample campaign data and results are fictional. No paid campaign has been launched, no ad account has been connected and no actual sales or performance are claimed.
 
 ## Brand
 - Category: Beauty and skincare
@@ -18,6 +20,7 @@ Sparsh is a hypothetical Indian skincare brand. Campaign idea: **Daily care, sof
 - [Budget and KPIs](budget-and-kpis.md)
 - [Illustrative performance data](data/campaign-performance.csv)
 - [Interactive dashboard](dashboard/index.html)
+- [Sparsh logo (SVG)](assets/sparsh-logo.svg)
 
 Open dashboard/index.html in a browser. Data is fictional practice data; replace it with verified platform exports after a real campaign runs.
 
